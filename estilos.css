@@ -1,0 +1,66 @@
+/*Selectores basicos*/
+p{color:rgb(87, 13, 148);} /*aplica el color a todo el texto dentro de las etiquetas <p>*/
+   .titulob {font-size: 24px;} /*Aplica e tamño de fuente de 24 px a los elementos cn la clase titulo*/
+   #principal {background: rgb(245, 1, 253);} /*da un color de fondo a los id, al elemento id "principal"*/
+   div p{color:brown;} /*aplica el color dentro de un div o parrafo recien estara en color*/
+/*Propiedades visuales de documentos*/
+body{
+    color:black; /* Color de texto principal*/
+    background-color: white; /* color de fondo del cueerpo del documento*/
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; /* fuente principal del documento*/
+    line-height: 16px;/*Tamaño de fuente principal*/
+    text-align: center; /* alineacion de tetxto al centro con defecto*/
+}
+/*Caja y Bordes*/
+.caja{
+    width: 200px; /*ancho de la caja*/
+    height: 100px;/*alto de la caja*/
+    margin: 10px auto;/*margen superior e inferior de 10 px y centrado horizontal*/
+    padding: 15px;/*relleno interno de 15px*/
+    border: 2px solid purple; /* borde con 2px de grosor, color purpura y estulo solido*/
+    border-radius: 10px;/*bordes redondeados 10 px*/
+    box-shadow: 2px 2px 5px gray; /*sombra debaj de la caja para efectos de profundidad*/
+}
+/*posicionamiento y distribucion*/
+.elementos{
+    display: flex;/*activa el flexbox centrar y distribuir elementos facilmente*/
+    justify-content: center;/*centra el contenido horizontal dentro de elemento*/
+    align-items: center;/*centra el contenid verticalmente dentro del elemento*/
+    position: relative; /*permite ajustar la posicion usando top, left y demas*/
+    top: 10px;/*desplazar el elemento 10 px hacia abajo desde su pocision actual*/
+    left: 20px;/*este despaza hacia la derecha*/
+    z-index: 1;/*define la propiedad de apilamiento(mas alto = mas adelante)*/
+    background: palevioletred;/*fondo color*/
+    width: 200px;/*ancho de elemento*/
+    height: 100px;/*alto del elemento*/
+    color: rgb(223, 6, 42);/*color de texto dentro del elemento*/
+    border-radius: 10px;/*border redondeados*/
+}
+/*transformaciones o tansiciones*/
+.elementos:hover{ /*hover indica que se aplica cuando el mouse esta sobre el elemento*/
+    transform: scale(1.1) rotate(5deg); /*aumenta el tamaño del elemento al pasar el mouse*/
+    transition: transform 0.3s ease-in-out; /*ease-in-out hace que la transicion sea suave*/
+    background-color: lightblue; /*cambia el color de fondo al pasar el mouse*/
+}
+@keyframes mover { /*keyframes define una animacion llamada mover*/
+    from {transform: translateX(0);} /*inicia en su posicion original*/
+    to {transform: translateX(100px);} /*se mueve 100 px a la derecha*/
+    
+}
+.animar{
+    animation: mover 2s infinite alternate; /*aplica la animacion llamada mover, dura 2 segundos y se repite infinitamente*/
+}
+/*diseño responsivo*/
+@media (max-width: 600px){ /*aplica estilos cuando el ancho de la pantalla es menor a 600 px*/
+    body {
+        background-color: lightgray; /*cambia el color de fondo del cuerpo a gris claro*/
+        font-size: 14px; /*reduce el tamaño de fuente para pantallas pequeñas*/
+    }
+}
+/*con Grid*/
+.grid{ /*el grid es un sistema de diseño en dos dimensiones*/
+    display: grid; /*activa el sistma de cuadricula*/
+    grid-template-columns: 1fr 1fr 1fr; /*define 3 columnas de igual tamaño*/
+    gap: 10px; /*espacio entre filas y columnas*/
+    margin-top: 30px; /*margen superior de 30 px*/
+}
