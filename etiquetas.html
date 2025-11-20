@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head> <!--contenedor de metadatos-->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="DEscripcion de la pagina"> <!--descripcion del contenido de la pagina-->
+
+    <meta name="keywords" content="HTML, CSS, JavaScript"> <!--palabras clave para motores de busqueda-->
+
+    <meta name="author" content="Tu Nombre"> <!--autor del documento-->
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!--compatibilidad con navegadores antiguos-->
+
+    <link rel="stylesheet" href="styles.css"> <!--enlace a hoja de estilos externa-->
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon"> <!--icono de la pagina-->
+
+    <script src="script.js" defer></script> <!--enlace a archivo de JavaScript-->
+
+    <title>Titulo de la Pagina</title>
+
+</head>
+
+<body>
+    <header>
+        <div><!--contenedor  generic de bloque-->
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="logo de la empresa" width="100" height="50"> <!--imagen con atributos de ancho y alto-->
+
+            <h1>Bienvenido a Mi Pagina Web</h1> <!--encabezado--> 
+
+        </div>
+
+        <nav>
+
+            <ul> <!--lista desordenada-->
+
+                <li><a href="#home">Inicio</a></li> <!--elemento de lista con enlace-->
+
+                <li><a href="#about">Acerca de</a></li>
+
+                <li><a href="#services">Servicios</a></li>
+
+                <li><a href="#contact">Contacto</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main> <!--Contenido principal de la pagina-->
+
+        <section id="Inicio"> <!--Agrupa contenido segun la tematica-->
+
+            <h2>Bienvenidos</h2> 
+
+            <p>Este es un <strong>parrafo</strong> con <em>Diferentes</em> etiquetas de <mark>Formato</mark>.</p>
+
+            <!-- <strong> da importancia fuerte (negrita) -->
+
+            <!-- <em> da énfasis (cursiva) -->
+
+            <!-- <mark> resalta texto -->
+
+            <p>texto con <small>Letra Pequeña</small> y <sup>superindice</sup> o  <sub>sobindice</sub>.</p>
+
+            <!-- <small> texto pequeño -->
+
+            <!-- <sup> superindice -->
+
+            <!-- <sub> subindices -->
+
+            <blockquote cite="https://www.bing.com/search?pglt=929&q=articulo+IA&cvid=2ea41c3a5af7441abdf47230499314e4&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIGCAEQABhAMgYIAhAAGEAyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEAAYQDIGCAcQABhAMgYICBAAGEDSAQgyNDAyajBqMagCCLACAQ&FORM=ANNTA1&PC=ACTS"> <!--cita en bloque con atributo de fuente-->
+
+                <p>"La vida es lo que sucede mientras estás ocupado haciendo otros planes."</p>
+
+            </blockquote>
+
+            <p> Puedes visitar <a href="https://ejemplo.com" target="_blank" rel="noopener">Este enlace externo</a>.</p>
+
+        </section>
+        <section id="acerca">
+            <h2>Sobre nosotros</h2>
+            <article>
+                <h3>Nuestra historia</h3>
+                <p>Fundados en <time datetime="2020-01-15">1 de enero del 2020</time></p>
+                <p>Direccion: <address> Calle Final olañenta</address></p>
+                <details> <!--widgets desplegable interactivo-->
+                    <summary>Mas informacion</summary> <!--resumen visible-->
+                    <p>Somos una empresa dedicada a brindar soluciones tecnologicas</p>
+                </details>
+            </article>
+            <aside>
+                <h4>Noticias recientes</h4>
+                <p>Lanzamiento de nuestro nuevo producto el: <time datetime="2025-11-15"> 15 de noviembre del 2025</time></p>
+            </aside>
+        </section>
+        <section id="servicios">
+            <h2>Nuestros Servicios</h2> <!--h1 o 2 o 3 o 4 son para tamañis-->
+            <div>
+                <ol> <!--lista ordenada numerada-->                                       
+                <li>Desarrollo Web</li>
+                <li>Aplicaciones Móviles</li>
+                <li>Consultoría en TI</li>
+            </ol> <!--ol es para ennumerar y ul para poner * o viñetas-->
+            </div>
+            <div>
+                <dl> <!--lista de definiciones-->
+                    <dt>HTML</dt> <!--término osea el titulo con dt-->
+                    <dd>Lenguaje de marcado para crear páginas web.</dd> <!--definición y dd para o que esta escrito abajo como parrafo-->
+                    <dt>CSS</dt>
+                    <dd>Lenguaje de estilos para diseñar páginas web.</dd>
+                    <dt>JavaScript</dt>
+                    <dd>Lenguaje de programación para la web.</dd>
+                </dl>
+            </div>
+            <!--tablas-->
+            <table border="1"> <!--crea tabla-->
+                <caption>Lista de Precios</caption> <!--titulo de la tabla-->
+                <thead> <!--encabezado de la tabla-->
+                    <tr> <!--fila-->
+                        <th>Servicio</th> <!--celda de encabezado-->
+                        <th>Precio</th>
+                        <th>Duracion</th>
+                    </tr>
+                </thead>
+                <tbody> <!--cuerpo de la tabla-->
+                    <tr>
+                        <td>Desarrollo Web</td> <!--celda de datos-->
+                        <td>1000 bs</td>
+                        <td>30 dias</td>
+                    </tr>
+                    <tr>
+                        <td>Aplicaciones Móviles</td>
+                        <td>1500 bs</td>
+                        <td>45 dias</td>
+                    </tr>
+                    <tr>
+                        <td>Consultoría en TI</td>
+                        <td>200 bs/hr</td>
+                        <td>Variable</td>
+                    </tr>
+                </tbody>
+                <tfoot> <!--pie de la tabla-->
+                    <tr>
+                        <td colspan="3">Contacta con nosotros para más información</td> <!--colspan une celdas-->
+                    </tr>
+            </table>
+        </section>
+        <section id="multimedia">
+            <h2>Multimedia</h2>
+            <figure> <!--contenedor para imagenes con pie de foto-->
+                <img src="https://tse1.mm.bing.net/th/id/OIP.y_Eee4dwqxRGHIgt3U5hfQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" loading="lazy"> <!-- alt="Imagen de ejemplo" width="300" height="200" imagen con atributos de ancho y alto-->
+                <figcaption>Figura 1: Una imagen de ejemplo.</figcaption> <!--pie de foto-->
+            </figure>
+            <figure>
+            <video width="320" height="240" controls> <!--video con controles-->
+                <source src="Download (1).mp4" type="video/mp4">
+                Tu navegador no soporta el elemento de video.
+            </video>
+            <figcaption>Video de ejemplo</figcaption>
+            </figure>
+            <figure>
+                <audio controls> <!--audio con controles-->
+                    <source src="audio-sample.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+                <figcaption>Audio de ejemplo</figcaption>
+            </figure>
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" width="560" height="315" frameborder="0" title="video e youtube" allowfullscreen></iframe> <!--incrustar contenido externo-->   
+        </section>
+        <section id="Contacto"> 
+            <h2>Contactanos</h2>
+            <form action="/enviar" method="post"> <!--Crear formulario-->
+                <fieldset> <!--Agrupar elementos relacionados-->
+                    <legend>Datos personales</legend>
+                    <label for="nombre">Nombre:</label> <!--etiqueta para campo de formulario-->
+                    <input type="text" id="nombre" name="nombre" required> <!--campo de texto-->
+                    <br></br>
+                    <label for="telefono">Telefono:</label>
+                    <input type="telefono" id="telefono" name="email" required> <!--campo de email-->
+                    <br></br>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="Edad" rows="4" cols="50" required></textarea> <!--area de texto-->
+                    <br></br>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="tu@gmail.com" required> <!--campo de email-->
+                    <br></br>
+                    <label for="pais">Pais:</label>
+                    <select id="pais" name="pais"> <!--lista desplegable-->
+                        <option value="bolivia">Bolivia</option>
+                        <option value="argentina">Argentina</option>
+                        <option value="chile">Chile</option>
+                        <option value="peru">Peru</option>
+                    </select>
+                    <br></br>
+                    <label for="rango"> satisfaccion de atenciond e uno al 10</label>
+                    <input type="range" id="rango" name="rango" min="1" max="10"> <!--barra de rango-->
+                    <br></br>
+                    <label for="color">color favorito</label>
+                    <input type="color" id="color" name="color"> <!--selector de color-->
+                    <br></br>
+                    <input type="submit" value="Enviar"> <!--boton de envio-->
+                </fieldset>
+                <fieldset>
+                    <legend>Preferencias</legend>
+                    <label form="pais" name="pais">Selecciona un pais:</label>
+                    <select id="pais" name="pais">
+                        <option value="bolivia">Bolivia</option>
+                        <option value="argentina">Argentina</option>
+                        <option value="chile">Chile</option>
+                        <option value="peru">Peru</option>
+                    </select>
+                    <br></br>
+                    <p>Genero</p>
+                    <input type="radio" id="masculino" name="genero" value="masculino">
+                    <label for="masculino">Masculino</label>
+                    <input type="radio" id="femenino" name="genero" value="femenino">
+                    <label for="femenino">Femenino</label>
+                    <input type="radio" id="otro" name="genero" value="otro">
+                    <label for="otro">Otro</label>
+                    <br></br>
+                    <p>Intereses</p>
+                    <input type="checkbox" id="tecnologia" name="intereses" value="tecnologia"> <!--casilla de verificacion-->
+                    <label for="tecnologia">Tecnologia</label>
+                    <input type="checkbox" id="deportes" name="intereses" value="deportes">
+                    <label for="deportes">Deportes</label>
+                    <input type="checkbox" id="musica" name="intereses" value="musica">
+                    <label for="musica">Musica</label>
+                    <br></br>
+                    <label for="mensaje">Mensaje</label>
+                    <br></br>
+                    <textarea id="mensaje " name="mensaje" rows="4" cols="50" placeholder="Deja tu mensaje"></textarea>
+                    <br></br>
+                    <!--carga de archivos-->
+                    <label form="archivos">Sube tus archivos:</label>
+                    <input type="file" id="archivos" name="archivos" accept=".pdf, .doc, .docx,.jpg,.png"> <!--acepta ciertos tipos de archivos-->
+                    <br></br>
+                </fieldset>
+                    <input type="submit" value="Enviar"> <!--boton de envio-->
+                    <input type="reset" value="Restablecer"> <!--boton para restablecer formulario-->
+                    <button type="button" onclick="alert('Gracias por visitar nuestra pagina!')">Haz clic aqui</button> <!--boton con accion de JavaScript-->
+            </form>
+        </section>
+        <section>
+            <h2>otros elementos</h2>
+            <p>ejemplo de linea horizontal</p>
+            <hr> <!--linea divisoria horizontal -->
+            <!--fragmentos de codigo-->
+            <p>Codigo en linea: <code><console class="log">hola</console></code></p>
+            <p>Bloque de Codigo</p>
+            <pre><!--el pre es uun texto pre formateado y este si o si respeta los espacios-->
+                <code>
+                    function saludar (){
+                        console.log("hola mundo")
+                    }
+                </code>
+            </pre> 
+            <p>Texto <del>Tachador</del> y <ins>insertado o subrayado</ins> </p>
+            <!-- <del> es texto eliminado o tachado y <ins> subrayado-->
+            <p>Abreviatura: <abbr title="Hypertext Markup Languaje">HTML</abbr> </p> <!--abreviatura con titulo-->
+            <p>Variables matematicas <var>X</var> + <var> Y </var> = <var>Z</var> </p> <!--variables o terminos-->
+            <p>Entrada de teclado: Presiona <kbd>Ctrl</kbd>+<kbd>C</kbd> </p> <!--entrada de teclado-->
+            <p>Salida de Programa: <samp>Error 404: pagina no encontrada</samp> </p><!--salida del programa-->
+            <meter value="7" min="0" max="10">7 a 10</meter> <!--indicador de valor dentro de un rngo ESTATICO-->
+            <progress value="70" max="100">70%</progress> <!--barra de progreso, este dimensiona, mientras el meter no-->
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2025 todos los derechos reservados</p>
+        <p>
+            <a href="https://facebook.com" aria-label="Visitar facebook">Facebook</a>
+            <a href="https://instagram.com" aria-atomic="Visitar instaram">Instraram</a>
+            <a href="https://X.com" aria-checked="Visitar X"> X</a>
+        </p>
+    </footer>
+</body>
+</html>
